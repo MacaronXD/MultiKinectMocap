@@ -1,0 +1,20 @@
+﻿MultiKinectMocap - third-party components
+
+multikinectmocap/bin/k2bridge.dll and k2bridge_cpu.dll statically contain:
+- libfreenect2 (OpenKinect project, commit fd64c5d), Apache License 2.0 / GPL 2.0
+  https://github.com/OpenKinect/libfreenect2
+- libusb 1.0.29, LGPL 2.1 or later
+  https://github.com/libusb/libusb
+The complete source of the bridge and the build script (which rebuilds the DLL from checkouts of these
+libraries, so another libusb version can be used) are in bridge_src/.
+
+Included (multikinectmocap/res/):
+- face_landmark.tflite, iris_landmark.tflite, hand_landmark_full.tflite and hand_landmark_lite.tflite
+  from MediaPipe (Google), Apache License 2.0
+  https://github.com/google-ai-edge/mediapipe
+
+Downloaded on first use:
+- YOLOX person detector and RTMPose body+feet models, OpenMMLab / MMPose, Apache License 2.0
+  https://github.com/open-mmlab/mmpose
+
+Installed by setup.bat: NumPy, SciPy, OpenCV, Numba, zstandard, Qt for Python (LGPL 3), ONNX Runtime.

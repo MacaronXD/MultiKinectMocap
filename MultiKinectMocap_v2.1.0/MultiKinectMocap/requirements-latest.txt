@@ -1,0 +1,9 @@
+# Used by setup.bat when requirements.txt (the tested versions) has no build for a new Python yet:
+# the newest versions of the same libraries, within the major versions the app is written for.
+numpy>=2.3,<3
+scipy>=1.15,<2
+opencv-python-headless>=5.0,<6
+numba>=0.61,<2
+zstandard>=0.23,<1
+PySide6-Essentials>=6.8,<7
+onnxruntime-directml>=1.20,<2; sys_platform == "win32"
